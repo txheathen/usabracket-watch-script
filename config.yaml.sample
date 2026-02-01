@@ -1,0 +1,22 @@
+# USA Bracketing Watch Configuration
+
+# Event URL (the bout_board URL from usabracketing.com)
+event_url: "https://www.usabracketing.com/events/YOUR-EVENT-ID/bout_board?public=true"
+
+# Credentials (your usabracketing.com login)
+username: "your_username"
+password: "your_password"
+
+# Filter to specific mats (empty list = show all mats)
+# Example: [1, 3, 5] to show only mats 1, 3, and 5
+mats: []
+
+# Names to highlight in red (case-insensitive partial match)
+highlight_names:
+  - "Wrestler Name"
+
+# Refresh interval in seconds
+refresh_interval: 30
+
+# Show only bouts with highlighted names (true) or all bouts (false)
+highlight_only: false
