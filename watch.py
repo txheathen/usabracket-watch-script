@@ -25,6 +25,7 @@ class Colors:
     MAGENTA = '\033[95m'
     CYAN = '\033[96m'
     WHITE = '\033[97m'
+    BLACK = '\033[30m'
     BOLD = '\033[1m'
     DIM = '\033[2m'
     RESET = '\033[0m'
@@ -242,9 +243,9 @@ def display_bouts(bouts, config, event_title):
         for b in by_mat[mat]:
             # Status indicator
             if b['status'] == 'CURRENT':
-                status_str = f"{Colors.BG_GREEN}{Colors.WHITE} NOW {Colors.RESET}"
+                status_str = f"{Colors.BG_GREEN}{Colors.BLACK}{Colors.BOLD} NOW {Colors.RESET}"
             elif b['status'] == 'ON-DECK':
-                status_str = f"{Colors.BG_YELLOW}{Colors.WHITE} DECK {Colors.RESET}"
+                status_str = f"{Colors.BG_YELLOW}{Colors.BLACK}{Colors.BOLD} DECK {Colors.RESET}"
             else:
                 status_str = f"{Colors.DIM} next {Colors.RESET}"
 

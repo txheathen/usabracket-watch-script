@@ -1,0 +1,17 @@
+# Credentials
+config.yaml
+
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
